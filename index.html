@@ -4,19 +4,23 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="robots" content="noindex, follow">
-  <meta name="theme-color" content="#0d0d0d">
+  <meta name="theme-color" content="#080808">
   <meta name="description" content="Cartas de DOZE Burger & Drink, Llucmajor. Español, English, Deutsch y bebidas y postres.">
   <title>La carta | DOZE Burger & Drink</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="preload" href="fonts/bebas-neue.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fonts/dm-sans.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="styles.css?v=20260915-web">
+  <link rel="stylesheet" href="navidad.css?v=20261126">
   <script src="menu.js?v=20261002-carta-activa" defer></script>
 </head>
 <body>
   <main>
     <section id="selector" class="selector" aria-labelledby="selector-title">
       <header class="brand">
+        <picture class="brand-art">
+          <source media="(max-width: 540px)" srcset="navidad/cambio-de-turno-movil.webp">
+          <img src="navidad/cambio-de-turno.webp" width="1881" height="836" alt="" fetchpriority="high" decoding="async">
+        </picture>
         <p class="wordmark" aria-label="DOZE">DO<span>Z</span>E</p>
         <p class="brand-subtitle">BURGER <span>&</span> DRINK</p>
         <div class="brand-rule" aria-hidden="true"><span></span><i></i><span></span></div>

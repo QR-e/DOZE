@@ -25,7 +25,7 @@ cd DOZE
 python -m http.server 8000 --bind 127.0.0.1
 ```
 
-Abre [127.0.0.1:8000](http://127.0.0.1:8000/). HTML, CSS y JavaScript son propios; las tipografías Bebas Neue y DM Sans se cargan desde Google Fonts.
+Abre [127.0.0.1:8000](http://127.0.0.1:8000/). HTML, CSS y JavaScript son propios. Las fuentes Bebas Neue y DM Sans se sirven desde `fonts/`.
 
 ## Dónde está cada cosa
 
@@ -34,6 +34,7 @@ Abre [127.0.0.1:8000](http://127.0.0.1:8000/). HTML, CSS y JavaScript son propio
 | `index.html` | Selector, visor y enlaces alternativos sin JavaScript. |
 | `menu.js` | Edición activa, documentos, idiomas y navegación por fragmentos. |
 | `styles.css` | Diseño adaptable y apariencia de la carta. |
+| `navidad.css` y `navidad/` | Estilos e ilustraciones de «Cambio de turno». |
 | `cartas/2026-09-15/` | PDF e imágenes de la edición que sirve actualmente el visor. |
 
 ## Actualizar las cartas

@@ -1,0 +1,166 @@
+@font-face {
+  font-family: "Bebas Neue";
+  src: url("fonts/bebas-neue.woff2") format("woff2");
+  font-weight: 400;
+  font-display: block;
+}
+
+@font-face {
+  font-family: "DM Sans";
+  src: url("fonts/dm-sans.woff2") format("woff2");
+  font-weight: 100 1000;
+  font-display: block;
+}
+
+:root {
+  --background: #080808;
+  --foreground: #fff0d2;
+  --primary: #ed0033;
+  --muted: #ece0ca;
+  --paper: #f9ecd0;
+  --ink: #150d09;
+}
+
+.selector {
+  --brand-top: clamp(45px, 7vh, 76px);
+  padding-top: var(--brand-top);
+}
+
+.brand {
+  position: relative;
+  isolation: isolate;
+  min-height: calc((min(100vw, 780px) - 48px) / 2.25 - var(--brand-top));
+}
+
+.brand-art {
+  position: absolute;
+  z-index: -1;
+  inset: calc(-1 * var(--brand-top)) 0 auto;
+  pointer-events: none;
+}
+
+.brand-art img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.brand .wordmark {
+  font-size: clamp(86px, 10vw, 148px);
+}
+
+.brand-subtitle {
+  font-size: clamp(21px, 3.3vw, 34px);
+}
+
+.brand-rule {
+  width: 37%;
+}
+
+.location {
+  text-shadow: 0 1px 3px var(--background);
+}
+
+.choice-outline,
+.document-nav a {
+  border-color: var(--foreground);
+}
+
+.viewer-header {
+  position: relative;
+  isolation: isolate;
+  background:
+    url("navidad/rama.webp") no-repeat right bottom / auto min(60px, 7vw),
+    var(--background);
+  border-color: var(--foreground);
+}
+
+.viewer-header::before {
+  position: absolute;
+  z-index: -1;
+  inset: auto auto 0 0;
+  width: min(105px, 19vw);
+  height: 55px;
+  background: radial-gradient(circle at center, var(--primary) 1px, transparent 1.3px) 0 0 / 5px 5px;
+  mask-image: radial-gradient(ellipse at bottom left, #000 5%, transparent 72%);
+  content: "";
+  pointer-events: none;
+}
+
+.document-intro {
+  position: relative;
+  max-width: 1050px;
+  margin: 0 auto 12px;
+  background: var(--paper);
+  color: var(--ink);
+}
+
+.document-intro::before,
+.document-intro::after {
+  position: absolute;
+  inset: 7px 12px auto;
+  height: 5px;
+  border-block: 1px solid var(--ink);
+  border-bottom: 2px solid var(--primary);
+  content: "";
+  pointer-events: none;
+}
+
+.document-intro::after {
+  inset: auto 12px 7px;
+  transform: scaleY(-1);
+}
+
+.document-intro h1 {
+  font-size: clamp(36px, 5vw, 56px);
+  font-style: italic;
+}
+
+.document-intro p {
+  color: inherit;
+}
+
+.document-intro .website-link {
+  margin-top: 6px;
+}
+
+.document-intro .website-link:focus-visible {
+  outline-color: var(--ink);
+}
+
+@media (max-width: 540px) {
+  .selector {
+    --brand-top: clamp(37px, 15vw, 60px);
+  }
+
+  .brand {
+    min-height: calc(min(100vw, 400px) / 1.45 - var(--brand-top));
+  }
+
+  .brand-art {
+    inset-inline: -24px;
+  }
+
+  .brand .wordmark {
+    font-size: clamp(62px, 22vw, 91px);
+  }
+
+  .brand-subtitle {
+    font-size: clamp(16px, 5.2vw, 21px);
+    letter-spacing: .11em;
+    padding-left: .11em;
+  }
+
+  .brand-rule {
+    width: 38%;
+    margin: 10px auto 6px;
+  }
+
+  .location {
+    font-size: 12px;
+  }
+
+  .selector h1 {
+    margin-top: 20px;
+  }
+}
